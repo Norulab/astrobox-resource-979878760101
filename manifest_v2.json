@@ -10,7 +10,7 @@
     "author": [{"name": "Norulab"}]
   },
   "downloads": {
-    "xmb10": {"version": "1.0.1", "file_name": "norulab-rivage-band10.face"}
+    "xmb10": {"version": "1.0.1", "file_name": "norulab-rivage-band10.face", "versionCode": 65537}
   },
   "links": [{"icon": "house", "title": "Norulab", "url": "https://norulab.com/"}],
   "ext": {
