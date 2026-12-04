@@ -1,0 +1,43 @@
+RIVAGE · NORULAB · 1.0.1
+Xiaomi Smart Band 10 · standard / estándar · o66 · 212 × 520
+
+FR — Bêta pour le Smart Band 10 standard. L’écran actif affiche l’heure, les
+minutes, le jour et le mois. La veille affiche l’heure. Le studio a contrôlé le
+rendu et décodé le fichier compilé. L’essai sur bracelet physique reste à faire.
+Sur Android, synchronisez le bracelet dans Mi Fitness. Dans Notify for Xiaomi,
+gardez le jumelage Mi Fitness existant et vérifiez que le bracelet est connecté.
+Ouvrez la rubrique cadrans de Notify, choisissez un fichier local et sélectionnez
+norulab-rivage-band10.face. Gardez le téléphone près du bracelet jusqu’à la fin
+du transfert. Si l’application propose une réinitialisation, arrêtez la procédure.
+Pour revenir en arrière, choisissez un cadran intégré sur le bracelet.
+
+EN — Beta for the standard Smart Band 10. The active display shows hours,
+minutes, day and month. Ambient mode shows the time. The studio checked the
+rendered design and decoded the compiled file. Physical testing is pending.
+On Android, sync the band in Mi Fitness. In Notify for Xiaomi, keep the existing
+Mi Fitness pairing and check that the band is connected. In Notify's watch-face
+section, select a local file and choose norulab-rivage-band10.face. Keep the
+phone near the band until the transfer finishes. Stop if asked to reset the
+band. Select a built-in face on the band to switch back.
+
+ES — Beta para la Smart Band 10 estándar. La pantalla activa muestra las horas,
+los minutos, el día y el mes. En reposo se muestra la hora. El estudio ha
+comprobado el diseño y el archivo compilado. Falta la prueba en una pulsera real.
+En Android, sincroniza la pulsera en Mi Fitness. En Notify for Xiaomi conserva
+el emparejamiento existente de Mi Fitness y comprueba la conexión. Abre la
+sección de esferas de Notify, elige un archivo local y selecciona
+norulab-rivage-band10.face. Mantén el teléfono cerca hasta que finalice la
+transferencia. Detente si se te pide restablecer la pulsera. Para volver,
+selecciona una de las esferas integradas en la pulsera.
+
+中文 — 适用于小米手环 10 标准版。主屏显示小时、分钟、日和月，息屏显示时间。
+本测试版已经过软件预览及文件校验，尚待实机测试。在安卓手机上先使用小米运动健康
+同步手环。在 Notify for Xiaomi 中保留已有配对，确认设备已连接后，在表盘页面选择
+本地文件 norulab-rivage-band10.face。传输期间保持手环靠近手机。若提示重置手环，
+请停止操作。可在手环上切换回内置表盘。
+
+Notify for Xiaomi
+https://play.google.com/store/apps/details?id=com.mc.xiaomi1
+Installation
+https://github.com/utsabfdahal/band10-toolkit/blob/main/docs/installation.md
+© Norulab. Numerals / Chiffres / Cifras / 数字字体 — licence-chiffres.txt

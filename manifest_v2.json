@@ -1,0 +1,23 @@
+{
+  "item": {
+    "id": "979878760101",
+    "restype": "watchface",
+    "name": "Rivage 海岸",
+    "description": "Norulab 原创数字表盘，适用于小米手环 10 标准版。陶瓷色块环绕上下排列的小时和分钟，日期按日、月显示。息屏时仅保留数字时间。此测试版已完成软件预览与二进制回读校验，尚待实机测试。",
+    "preview": ["media/active.png", "media/ambient.png"],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [{"name": "Norulab"}]
+  },
+  "downloads": {
+    "xmb10": {"version": "1.0.1", "file_name": "norulab-rivage-band10.face"}
+  },
+  "links": [{"icon": "house", "title": "Norulab", "url": "https://norulab.com/"}],
+  "ext": {
+    "i18n": {
+      "fr": {"name": "Rivage", "description": "L’heure et les minutes se superposent entre des aplats de couleur inspirés de la céramique. Le jour et le mois figurent sous l’heure. En veille, les chiffres se détachent sur fond noir. Bêta pour Xiaomi Smart Band 10 standard. Rendu et fichier compilé vérifiés. Essai sur bracelet à venir."},
+      "en": {"name": "Rivage", "description": "Hours and minutes are stacked between ceramic-inspired shapes, with the day and month below. Ambient mode shows the time on black. Beta for the standard Xiaomi Smart Band 10. Norulab checked the rendered design and decoded the compiled file. Testing on a physical band is pending."},
+      "es": {"name": "Rivage", "description": "Las horas y los minutos aparecen en dos líneas entre formas inspiradas en la cerámica. Debajo se muestran el día y el mes. La pantalla en reposo conserva la hora sobre fondo negro. Beta para la Xiaomi Smart Band 10 estándar. El estudio ha comprobado el diseño y el archivo compilado. Queda pendiente la prueba en una pulsera física."}
+    }
+  }
+}
