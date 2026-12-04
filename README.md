@@ -1,0 +1,17 @@
+# Rivage · Crique Azur for Xiaomi Smart Band 10
+
+Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Smart Band 10** (o66, 212 × 520). The hour and minutes sit between bands of ceramic colour, with the day and month below. Ambient mode shows the time on black.
+
+[Download the 1.0.1 watch face](https://github.com/Norulab/astrobox-resource-979878760101/releases/download/v1.0.1/norulab-rivage-band10.face) · [Installation guide](installation.txt) · [Norulab portfolio](https://norulab.com/en/watch-faces/#rivage-smart-band-10)
+
+| Active | Ambient |
+|---|---|
+| ![Active display](media/active.png) | ![Ambient display](media/ambient.png) |
+
+## Installation and testing
+
+Open the `.face` file in a compatible Android installer with the paired band connected. The [installation guide](installation.txt) is available in French, English, Spanish and Catalan. To return to the previous design, choose a built-in watch face on the band.
+
+AstroBox Creator Console reads resource ID `979878760101`, version `1.0.1` and version code `65537`. Norulab decoded the compiled watch face and checked its active and ambient artwork. Transfer to a physical band still needs testing.
+
+The release file is 222,806 bytes. Its SHA-256 is `061dbc6780a3ea26105664b07feaac14607fd2f2bb737b80158628619120af1e`. [Release and files](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) · [AstroBox catalog submission](https://github.com/AstralSightStudios/AstroBox-Repo/pull/2754)
