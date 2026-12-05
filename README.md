@@ -17,3 +17,7 @@ For BandBurg, download the BIN, choose **文件安装** (file installation) in C
 AstroBox Creator Console reads resource ID `979878760101`, version `1.0.1` and version code `65537`. Norulab decoded the compiled watch face and checked its active and ambient artwork. Transfer to a physical band still needs testing.
 
 The release file is 222,806 bytes. Its SHA-256 is `061dbc6780a3ea26105664b07feaac14607fd2f2bb737b80158628619120af1e`. [Release and files](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) · [AstroBox catalog submission](https://github.com/AstralSightStudios/AstroBox-Repo/pull/2754)
+
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+
+[Rivage for Garmin](https://norulab.com/garmin-watch-faces/rivage/)
