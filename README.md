@@ -18,6 +18,15 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 
 **Mi Fitness.** If you prefer the built-in clock, use the [Crique Azur photo guide](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This option uses a PNG background. Mi Fitness supplies the time display.
 
+## 小米手环 10 标准版安装指南
+
+**Rivage · Crique Azur** 是 Norulab 设计的免费数字表盘，适用于小米手环 10 标准版（o66，212 × 520）。主屏分两行显示时、分，下方显示日期。息屏时只保留黑底数字时间。请先核对手环型号。
+
+- **BandBurg**：[下载 BIN 文件](https://github.com/Norulab/astrobox-resource-979878760101/releases/download/v1.0.1/norulab-rivage-band10.bin)，用 Chrome 或 Edge 打开 [BandBurg](https://bandburg.bandbbs.cn/)。连接手环后，进入「文件安装」，从下载目录选择 BIN 文件，确认类型为「表盘文件」。如果通过链接打开时提示 `setSelectedFile is not defined`，请直接打开 BandBurg 首页，手动选择已下载的文件。
+- **OronBox**：[下载 FACE 文件](https://github.com/Norulab/astrobox-resource-979878760101/releases/download/v1.0.1/norulab-rivage-band10.face)，打开[设备页面](https://oronbox.zxor.org/user/devices)，选择已连接的手环，点击「安装表盘」，再选择 FACE 文件。
+
+两个文件的内容相同，任选一种方式即可。已验证文件识别和表盘预览，尚未在实体手环上测试传输。要恢复原来的表盘，请在手环上切换回内置表盘。[Norulab 安装说明（英文）](https://norulab.com/en/watch-faces/#rivage-band10-clients)
+
 ## Installation and testing
 
 To switch back after installation, choose a built-in watch face on the band. [Offline installation notes](installation.txt)
