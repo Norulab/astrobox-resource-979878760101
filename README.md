@@ -8,9 +8,19 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 |---|---|
 | ![Active display](media/active.png) | ![Ambient display](media/ambient.png) |
 
+## Choose your installer
+
+[English](https://norulab.com/en/watch-faces/#rivage-smart-band-10) · [Français](https://norulab.com/fr/cadrans/#rivage-smart-band-10) · [Español](https://norulab.com/es/esferas/#rivage-smart-band-10) · [Català](https://norulab.com/ca/esferes/#rivage-smart-band-10)
+
+**Gadgetbridge on Android.** With the standard Smart Band 10 connected in Gadgetbridge, share the downloaded `.face` file from Downloads to Gadgetbridge. Check that the installer shows **Rivage** and the tall cream dial above before starting the transfer. The app’s file reader and preview were tested in simulation.
+
+**AstroBox.** Open Watch faces for your connected band, tap **+** and choose the downloaded `.face` file. The catalog submission is still awaiting changes. You can use the file directly.
+
+**Mi Fitness.** If you prefer the built-in clock, use the [Crique Azur photo guide](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This option uses a PNG background. Mi Fitness supplies the time display.
+
 ## Installation and testing
 
-Open the `.face` file in a compatible Android installer with the paired band connected. The [installation guide](installation.txt) is available in French, English, Spanish and Catalan. To return to the previous design, choose a built-in watch face on the band.
+To switch back after installation, choose a built-in watch face on the band. [Offline installation notes](installation.txt)
 
 For BandBurg, download the BIN, choose **文件安装** (file installation) in Chrome or Edge, and select **表盘文件** (watch face). In OronBox, open your connected band's device page, choose **安装表盘** (install watch face), and select the FACE file. Both downloads contain the same 222,806 bytes. [BandBurg BIN](https://github.com/Norulab/astrobox-resource-979878760101/releases/download/v1.0.1/norulab-rivage-band10.bin) · [BandBurg](https://bandburg.bandbbs.cn/) · [OronBox device guide](https://oronbox.zxor.org/user/devices)
 
