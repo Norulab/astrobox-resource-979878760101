@@ -8,6 +8,10 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 |---|---|
 | ![Active display](media/active.png) | ![Ambient display](media/ambient.png) |
 
+**Direct downloads from Norulab · 官网直接下载**
+
+[FACE · Gadgetbridge / OronBox](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.face) · [BIN · BandBurg](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.bin) · [Notify for Xiaomi](https://norulab.com/assets/portfolio/band10-1.0.1/installation.txt) · [Numeral licence · 数字字体许可](https://norulab.com/assets/portfolio/band10-1.0.1/licence-chiffres.txt)
+
 ## Choose your installer
 
 [English](https://norulab.com/en/watch-faces/#rivage-smart-band-10) · [Français](https://norulab.com/fr/cadrans/#rivage-smart-band-10) · [Español](https://norulab.com/es/esferas/#rivage-smart-band-10) · [Català](https://norulab.com/ca/esferes/#rivage-smart-band-10)
