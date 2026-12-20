@@ -39,6 +39,21 @@ For BandBurg, download the BIN, choose **文件安装** (file installation) in C
 
 AstroBox Creator Console reads resource ID `979878760101`, version `1.0.1` and version code `65537`. Norulab decoded the compiled watch face and checked its active and ambient artwork. Transfer to a physical band still needs testing.
 
+## Check the download before installing
+
+For release 1.0.1, the BIN and FACE files share the same content. [Band 10 Toolkit at 015545f](https://github.com/utsabfdahal/band10-toolkit/blob/015545f7cacfe8904812da438b950933e3937b9a/parser/binary.ts) reads only nine bytes of the ID. If it shows `979878760`, check the full ID before installing. On macOS or Linux, open a terminal in the download folder and run the following for the FACE file. For BandBurg, change the filename extension to `.bin`.
+
+```sh
+file=norulab-rivage-band10.face
+dd if="$file" bs=1 skip=40 count=12 2>/dev/null | tr -cd '0-9'
+echo
+shasum -a 256 "$file"
+```
+
+Expect `979878760101` and the SHA-256 below. If either differs, download version 1.0.1 again. The older 1.0.0 build has a separate ID, `847352961`.
+
+**下载检查** · 1.0.1 版的 BIN 和 FACE 文件内容相同。工具只显示前九位时，请核对完整编号 `979878760101` 和下方的 SHA-256。若不一致，请重新下载。
+
 The release file is 222,806 bytes. Its SHA-256 is `061dbc6780a3ea26105664b07feaac14607fd2f2bb737b80158628619120af1e`. [Release and files](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) · [AstroBox catalog submission](https://github.com/AstralSightStudios/AstroBox-Repo/pull/2754)
 
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
