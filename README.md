@@ -10,11 +10,13 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 
 **Direct downloads from Norulab · 官网直接下载**
 
-[FACE · Gadgetbridge / OronBox](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.face) · [BIN · BandBurg](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.bin) · [Notify for Xiaomi](https://norulab.com/assets/portfolio/band10-1.0.1/installation.txt) · [Numeral licence · 数字字体许可](https://norulab.com/assets/portfolio/band10-1.0.1/licence-chiffres.txt)
+[FACE · Band Faces / Gadgetbridge / OronBox](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.face) · [BIN · BandBurg](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.bin) · [Notify for Xiaomi](https://norulab.com/assets/portfolio/band10-1.0.1/installation.txt) · [Numeral licence · 数字字体许可](https://norulab.com/assets/portfolio/band10-1.0.1/licence-chiffres.txt)
 
 ## Choose your installer
 
 [English](https://norulab.com/en/watch-faces/#rivage-smart-band-10) · [Français](https://norulab.com/fr/cadrans/#rivage-smart-band-10) · [Español](https://norulab.com/es/esferas/#rivage-smart-band-10) · [Català](https://norulab.com/ca/esferes/#rivage-smart-band-10)
+
+**Band Faces on iPhone (iOS 17 or later).** Save the `.face` file to Files. Tap Share, choose Band Faces and check the target is the standard Smart Band 10 before sending over Bluetooth. We haven’t tested Rivage on a physical band yet. [iPhone guide and App Store link](https://norulab.com/en/watch-faces/#rivage-band10-iphone)
 
 **Gadgetbridge on Android.** With the standard Smart Band 10 connected in Gadgetbridge, share the downloaded `.face` file from Downloads to Gadgetbridge. Check that the installer shows **Rivage** and the tall cream dial above before starting the transfer. The app’s file reader and preview were tested in simulation.
 
@@ -26,6 +28,7 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 
 **Rivage · Crique Azur** 是 Norulab 设计的免费数字表盘，适用于小米手环 10 标准版（o66，212 × 520）。主屏分两行显示时、分，下方显示日期。息屏时只保留黑底数字时间。请先核对手环型号。
 
+- **iPhone（iOS 17 或更高版本）**：将 `.face` 文件存到“文件”App，轻点“分享”，选择 Band Faces。确认设备为小米手环 10 标准版后再通过蓝牙传输。尚未在实体手环上测试此表盘。[iPhone 安装指南（英文）](https://norulab.com/en/watch-faces/#rivage-band10-iphone)
 - **BandBurg**：[下载 BIN 文件](https://github.com/Norulab/astrobox-resource-979878760101/releases/download/v1.0.1/norulab-rivage-band10.bin)，用 Chrome 或 Edge 打开 [BandBurg](https://bandburg.bandbbs.cn/)。连接手环后，进入「文件安装」，从下载目录选择 BIN 文件，确认类型为「表盘文件」。如果通过链接打开时提示 `setSelectedFile is not defined`，请直接打开 BandBurg 首页，手动选择已下载的文件。
 - **OronBox**：[下载 FACE 文件](https://github.com/Norulab/astrobox-resource-979878760101/releases/download/v1.0.1/norulab-rivage-band10.face)，打开[设备页面](https://oronbox.zxor.org/user/devices)，选择已连接的手环，点击「安装表盘」，再选择 FACE 文件。
 
