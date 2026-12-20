@@ -61,6 +61,8 @@ Expect `979878760101` and the SHA-256 below. If either differs, download version
 
 The release file is 222,806 bytes. Its SHA-256 is `061dbc6780a3ea26105664b07feaac14607fd2f2bb737b80158628619120af1e`. [Release and files](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) · [AstroBox catalog approval](https://github.com/AstralSightStudios/AstroBox-Repo/pull/2754)
 
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
 [Rivage for Garmin](https://norulab.com/garmin-watch-faces/rivage/)
+
+[Request a custom watch face from Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
