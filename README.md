@@ -20,7 +20,9 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 
 **Gadgetbridge on Android.** With the standard Smart Band 10 connected in Gadgetbridge, share the downloaded `.face` file from Downloads to Gadgetbridge. Check that the installer shows **Rivage** and the tall cream dial above before starting the transfer. The app’s file reader and preview were tested in simulation.
 
-**AstroBox.** Open Watch faces for your connected band, tap **+** and choose the downloaded `.face` file. The catalog submission is still awaiting changes. You can use the file directly.
+**AstroBox.** [Open Rivage 海岸 in AstroBox](https://astrobox.online/open?source=res&res=Rivage%20%E6%B5%B7%E5%B2%B8&provider=official) or search for `Rivage 海岸` in the official catalog. Select the standard Xiaomi Smart Band 10 and check the preview. For manual installation, open Watch faces for your connected band, tap **+** and choose the downloaded `.face` file.
+
+**小米手环 10 标准版** · [在 AstroBox 中打开「Rivage 海岸」](https://astrobox.online/open?source=res&res=Rivage%20%E6%B5%B7%E5%B2%B8&provider=official)。也可以在官方源中搜索「Rivage 海岸」，核对设备型号和预览图后再安装。
 
 **Mi Fitness.** If you prefer the built-in clock, use the [Crique Azur photo guide](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This option uses a PNG background. Mi Fitness supplies the time display.
 
@@ -57,7 +59,7 @@ Expect `979878760101` and the SHA-256 below. If either differs, download version
 
 **下载检查** · 1.0.1 版的 BIN 和 FACE 文件内容相同。工具只显示前九位时，请核对完整编号 `979878760101` 和下方的 SHA-256。若不一致，请重新下载。
 
-The release file is 222,806 bytes. Its SHA-256 is `061dbc6780a3ea26105664b07feaac14607fd2f2bb737b80158628619120af1e`. [Release and files](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) · [AstroBox catalog submission](https://github.com/AstralSightStudios/AstroBox-Repo/pull/2754)
+The release file is 222,806 bytes. Its SHA-256 is `061dbc6780a3ea26105664b07feaac14607fd2f2bb737b80158628619120af1e`. [Release and files](https://github.com/Norulab/astrobox-resource-979878760101/releases/tag/v1.0.1) · [AstroBox catalog approval](https://github.com/AstralSightStudios/AstroBox-Repo/pull/2754)
 
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
