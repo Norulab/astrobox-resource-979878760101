@@ -18,6 +18,10 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 
 **Band Faces on iPhone (iOS 17 or later).** Save the `.face` file to Files. Tap Share, choose Band Faces and check the target is the standard Smart Band 10 before sending over Bluetooth. We haven’t tested Rivage on a physical band yet. [iPhone guide and App Store link](https://norulab.com/en/watch-faces/#rivage-band10-iphone)
 
+**OpenMemeBand on Android (alpha).** With your standard Smart Band 10 already connected, download the [1.0.1 FACE file](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.face). Open Band → Faces & apps → Install face from file and select the download. Norulab checked the file with the [OpenMemeBand parser](https://github.com/TouchTechClub/openmemeband/tree/d66c96d87fb1db50e12c36302c2c3c46699038d5). It recognised the format and reported no screen mismatch at 212 × 520. Transfer to a physical band remains untested.
+
+**OpenMemeBand 安卓版（测试阶段）。** 连接标准版小米手环 10 后，下载上方的 FACE 文件。在应用中选择 Band → Faces & apps → Install face from file，再选择下载的文件。Norulab 已验证文件格式和屏幕尺寸（212 × 520），尚未在实机上测试传输。
+
 **Gadgetbridge on Android.** With the standard Smart Band 10 connected in Gadgetbridge, share the downloaded `.face` file from Downloads to Gadgetbridge. Check that the installer shows **Rivage** and the tall cream dial above before starting the transfer. The app’s file reader and preview were tested in simulation.
 
 **AstroBox.** [Open Rivage 海岸 in AstroBox](https://astrobox.online/open?source=res&res=Rivage%20%E6%B5%B7%E5%B2%B8&provider=official) or search for `Rivage 海岸` in the official catalog. Select the standard Xiaomi Smart Band 10 and check the preview. For manual installation, open Watch faces for your connected band, tap **+** and choose the downloaded `.face` file.
