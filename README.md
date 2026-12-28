@@ -10,7 +10,7 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 
 **Direct downloads from Norulab · 官网直接下载**
 
-[FACE · Band Faces / Gadgetbridge / OronBox](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.face) · [BIN · BandBurg](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.bin) · [Notify for Xiaomi](https://norulab.com/assets/portfolio/band10-1.0.1/installation.txt) · [Numeral licence · 数字字体许可](https://norulab.com/assets/portfolio/band10-1.0.1/licence-chiffres.txt)
+[FACE · Band Faces / Gadgetbridge / OronBox](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.face) · [BIN · BandBurg](https://norulab.com/assets/portfolio/band10-1.0.1/norulab-rivage-band10.bin) · [Original 1.0.1 notes](https://norulab.com/assets/portfolio/band10-1.0.1/installation.txt) · [Numeral licence · 数字字体许可](https://norulab.com/assets/portfolio/band10-1.0.1/licence-chiffres.txt)
 
 ## Choose your installer
 
@@ -23,6 +23,10 @@ Crique Azur is a free digital watch face by Norulab for the **standard Xiaomi Sm
 **AstroBox.** [Open Rivage 海岸 in AstroBox](https://astrobox.online/open?source=res&res=Rivage%20%E6%B5%B7%E5%B2%B8&provider=official) or search for `Rivage 海岸` in the official catalog. Select the standard Xiaomi Smart Band 10 and check the preview. For manual installation, open Watch faces for your connected band, tap **+** and choose the downloaded `.face` file.
 
 **小米手环 10 标准版** · [在 AstroBox 中打开「Rivage 海岸」](https://astrobox.online/open?source=res&res=Rivage%20%E6%B5%B7%E5%B2%B8&provider=official)。也可以在官方源中搜索「Rivage 海岸」，核对设备型号和预览图后再安装。
+
+**Notify for Xiaomi.** The [compatibility table](https://mibandnotify.com/xiaomi-mi-band/) lists removal of the official app as a requirement for Smart Band 10. For a band already connected to Notify, use the [updated instructions](installation.txt) or the [Norulab guide](https://norulab.com/en/watch-faces/#rivage-band10-notify). The original archive predates this clarification.
+
+**Notify for Xiaomi。** [兼容性说明](https://mibandnotify.com/xiaomi-mi-band/)指出，小米手环 10 要求卸载官方应用。如果手环已连接 Notify，请参阅[更新后的安装说明](installation.txt)。原始压缩包中的说明早于本次更新。
 
 **Mi Fitness.** If you prefer the built-in clock, use the [Crique Azur photo guide](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This option uses a PNG background. Mi Fitness supplies the time display.
 
