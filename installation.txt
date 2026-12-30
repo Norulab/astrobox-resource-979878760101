@@ -4,6 +4,7 @@ Xiaomi Smart Band 10 · standard / estándar · o66 · 212 × 520
 FR — Bêta pour le Smart Band 10 standard. L’écran actif affiche l’heure, les
 minutes, le jour et le mois. La veille affiche l’heure. Le studio a contrôlé le
 rendu et décodé le fichier compilé. L’essai sur bracelet physique reste à faire.
+Synchronisez vos données avant de désinstaller Mi Fitness.
 Pour le Smart Band 10, Notify for Xiaomi indique que l’application officielle
 doit être désinstallée. Si le bracelet est déjà connecté à Notify sur Android,
 ouvrez la rubrique cadrans de Notify, choisissez un fichier local et sélectionnez
@@ -14,6 +15,7 @@ Pour revenir en arrière, choisissez un cadran intégré sur le bracelet.
 EN — Beta for the standard Smart Band 10. The active display shows hours,
 minutes, day and month. Ambient mode shows the time. The studio checked the
 rendered design and decoded the compiled file. Physical testing is pending.
+Sync your data before removing Mi Fitness.
 For Smart Band 10, Notify for Xiaomi lists removal of the official app as a
 requirement. If your band is already connected to Notify on Android, open its
 watch-face section, select a local file and choose norulab-rivage-band10.face. Keep the
@@ -23,6 +25,7 @@ band. Select a built-in face on the band to switch back.
 ES — Beta para la Smart Band 10 estándar. La pantalla activa muestra las horas,
 los minutos, el día y el mes. En reposo se muestra la hora. El estudio ha
 comprobado el diseño y el archivo compilado. Falta la prueba en una pulsera real.
+Sincroniza tus datos antes de desinstalar Mi Fitness.
 Para la Smart Band 10, Notify for Xiaomi indica que hay que desinstalar la
 aplicación oficial. Si la pulsera ya está conectada a Notify en Android, abre la
 sección de esferas de Notify, elige un archivo local y selecciona
@@ -32,6 +35,7 @@ selecciona una de las esferas integradas en la pulsera.
 
 中文 — 适用于小米手环 10 标准版。主屏显示小时、分钟、日和月，息屏显示时间。
 本测试版已经过软件预览及文件校验，尚待实机测试。Notify for Xiaomi 的兼容性说明指出，小米手环 10 要求卸载官方应用。
+卸载 Mi Fitness 前请先同步数据。
 如果手环已连接安卓手机上的 Notify，请在表盘页面选择
 本地文件 norulab-rivage-band10.face。传输期间保持手环靠近手机。若提示重置手环，
 请停止操作。可在手环上切换回内置表盘。
