@@ -32,9 +32,9 @@ For the standard Smart Band 10, [preview five more designs](https://norulab.com/
 
 **小米手环 10 标准版** · [在 AstroBox 中打开「Rivage 海岸」](https://astrobox.online/open?source=res&res=Rivage%20%E6%B5%B7%E5%B2%B8&provider=official)。也可以在官方源中搜索「Rivage 海岸」，核对设备型号和预览图后再安装。
 
-**Notify for Xiaomi.** The [compatibility table](https://mibandnotify.com/xiaomi-mi-band/) lists removal of the official app as a requirement for Smart Band 10. For a band already connected to Notify, use the [updated instructions](installation.txt) or the [Norulab guide](https://norulab.com/en/watch-faces/#rivage-band10-notify). The original archive predates this clarification.
+**Notify for Xiaomi.** The [compatibility table](https://mibandnotify.com/xiaomi-mi-band/) lists removal of the official app as a requirement for Smart Band 10. Sync your data before removing Mi Fitness. For a band already connected to Notify, use the [updated instructions](installation.txt) or the [Norulab guide](https://norulab.com/en/watch-faces/#rivage-band10-notify). The original archive predates this clarification.
 
-**Notify for Xiaomi。** [兼容性说明](https://mibandnotify.com/xiaomi-mi-band/)指出，小米手环 10 要求卸载官方应用。如果手环已连接 Notify，请参阅[更新后的安装说明](installation.txt)。原始压缩包中的说明早于本次更新。
+**Notify for Xiaomi。** [兼容性说明](https://mibandnotify.com/xiaomi-mi-band/)指出，小米手环 10 要求卸载官方应用。卸载 Mi Fitness 前请先同步数据。如果手环已连接 Notify，请参阅[更新后的安装说明](installation.txt)。原始压缩包中的说明早于本次更新。
 
 **Mi Fitness.** If you prefer the built-in clock, use the [Crique Azur photo guide](https://norulab.com/en/watch-faces/crique-azur/#mi-fitness). This option uses a PNG background. Mi Fitness supplies the time display.
 
